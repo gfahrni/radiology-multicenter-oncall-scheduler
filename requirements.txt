@@ -1,0 +1,4 @@
+# openpyxl est la seule dépendance externe, et uniquement pour les
+# adaptateurs Excel (gardes/excel_in.py, gardes/excel_out.py).
+# Le cœur du pipeline (p1..p6) reste en bibliothèque standard.
+openpyxl>=3.1

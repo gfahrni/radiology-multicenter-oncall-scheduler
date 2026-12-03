@@ -1,0 +1,18 @@
+{
+  "_comment": "Semaines où CHEF accepte une garde (L1 ou L2). 2028_H2 a volontairement 1 seule semaine pour tester le 'max selon dispo'.",
+  "round_id": "2027_H2",
+  "chef_id": "HOPAchef",
+  "available_weeks": [
+    "2027-W28",
+    "2027-W29",
+    "2027-W32",
+    "2027-W33",
+    "2027-W38",
+    "2027-W40",
+    "2027-W42",
+    "2027-W43",
+    "2027-W47",
+    "2027-W48",
+    "2027-W51"
+  ]
+}

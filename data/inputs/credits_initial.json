@@ -1,0 +1,8 @@
+{
+  "_comment": "Crédits au départ du 1er round. Un crédit positif = la personne a déjà fait trop de gardes; négatif = elle en doit. Laisser à 0 pour le 1er round. 'chef_history' ne sert qu'à alterner CHEF entre L1 et L2.",
+  "chef_history": {
+    "l1": 0,
+    "l2": 0
+  },
+  "people": {}
+}

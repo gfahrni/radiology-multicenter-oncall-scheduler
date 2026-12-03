@@ -1,0 +1,56 @@
+{
+  "_comment": "Semaines ISO à attribuer. 'holidays' = jours fériés (liste suisse); ajouter une ligne pour un férié supplémentaire.",
+  "round_id": "2029_H1",
+  "round_index": 5,
+  "label": "2029 – Semestre 1",
+  "weeks": [
+    "2029-W01",
+    "2029-W02",
+    "2029-W03",
+    "2029-W04",
+    "2029-W05",
+    "2029-W06",
+    "2029-W07",
+    "2029-W08",
+    "2029-W09",
+    "2029-W10",
+    "2029-W11",
+    "2029-W12",
+    "2029-W13",
+    "2029-W14",
+    "2029-W15",
+    "2029-W16",
+    "2029-W17",
+    "2029-W18",
+    "2029-W19",
+    "2029-W20",
+    "2029-W21",
+    "2029-W22",
+    "2029-W23",
+    "2029-W24",
+    "2029-W25",
+    "2029-W26"
+  ],
+  "holidays": [
+    {
+      "date": "2029-01-01",
+      "name": "Nouvel An"
+    },
+    {
+      "date": "2029-03-30",
+      "name": "Vendredi-Saint"
+    },
+    {
+      "date": "2029-04-02",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2029-05-10",
+      "name": "Ascension"
+    },
+    {
+      "date": "2029-05-21",
+      "name": "Lundi de Pentecôte"
+    }
+  ]
+}

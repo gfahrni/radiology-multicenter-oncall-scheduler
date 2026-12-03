@@ -1,0 +1,8 @@
+{
+  "_comment": "Paramètres d'algorithme modifiables. holiday_weight = poids du crédit fériés dans le choix des personnes (0 = ignoré).",
+  "hopa_share": 0.67,
+  "holiday_weight": 0.2,
+  "chef_prefer_non_holiday": true,
+  "weight_fairness_by_percent": true,
+  "min_one_hopa_per_week": true
+}

@@ -1,0 +1,52 @@
+{
+  "_comment": "Semaines ISO à attribuer. 'holidays' = jours fériés (liste suisse); ajouter une ligne pour un férié supplémentaire.",
+  "round_id": "2028_H1",
+  "round_index": 3,
+  "label": "2028 – Semestre 1",
+  "weeks": [
+    "2028-W01",
+    "2028-W02",
+    "2028-W03",
+    "2028-W04",
+    "2028-W05",
+    "2028-W06",
+    "2028-W07",
+    "2028-W08",
+    "2028-W09",
+    "2028-W10",
+    "2028-W11",
+    "2028-W12",
+    "2028-W13",
+    "2028-W14",
+    "2028-W15",
+    "2028-W16",
+    "2028-W17",
+    "2028-W18",
+    "2028-W19",
+    "2028-W20",
+    "2028-W21",
+    "2028-W22",
+    "2028-W23",
+    "2028-W24",
+    "2028-W25",
+    "2028-W26"
+  ],
+  "holidays": [
+    {
+      "date": "2028-04-14",
+      "name": "Vendredi-Saint"
+    },
+    {
+      "date": "2028-04-17",
+      "name": "Lundi de Pâques"
+    },
+    {
+      "date": "2028-05-25",
+      "name": "Ascension"
+    },
+    {
+      "date": "2028-06-05",
+      "name": "Lundi de Pentecôte"
+    }
+  ]
+}

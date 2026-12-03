@@ -1,0 +1,44 @@
+{
+  "_comment": "Semaines ISO à attribuer. 'holidays' = jours fériés (liste suisse); ajouter une ligne pour un férié supplémentaire.",
+  "round_id": "2029_H2",
+  "round_index": 6,
+  "label": "2029 – Semestre 2",
+  "weeks": [
+    "2029-W27",
+    "2029-W28",
+    "2029-W29",
+    "2029-W30",
+    "2029-W31",
+    "2029-W32",
+    "2029-W33",
+    "2029-W34",
+    "2029-W35",
+    "2029-W36",
+    "2029-W37",
+    "2029-W38",
+    "2029-W39",
+    "2029-W40",
+    "2029-W41",
+    "2029-W42",
+    "2029-W43",
+    "2029-W44",
+    "2029-W45",
+    "2029-W46",
+    "2029-W47",
+    "2029-W48",
+    "2029-W49",
+    "2029-W50",
+    "2029-W51",
+    "2029-W52"
+  ],
+  "holidays": [
+    {
+      "date": "2029-08-01",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2029-12-25",
+      "name": "Noël"
+    }
+  ]
+}

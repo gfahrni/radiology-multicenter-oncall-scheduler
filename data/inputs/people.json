@@ -1,0 +1,68 @@
+{
+  "_comment": "percent = taux d'activité. role=chef pour le chef de service HOPA (placé en premier, non crédité). Les ids sont utilisés partout ailleurs.",
+  "people": [
+    {
+      "id": "HOPAa",
+      "name": "HOPA a",
+      "group": "HOPA",
+      "percent": 80,
+      "role": "standard"
+    },
+    {
+      "id": "HOPAb",
+      "name": "HOPA b",
+      "group": "HOPA",
+      "percent": 100,
+      "role": "standard"
+    },
+    {
+      "id": "HOPAc",
+      "name": "HOPA c",
+      "group": "HOPA",
+      "percent": 80,
+      "role": "standard"
+    },
+    {
+      "id": "HOPAd",
+      "name": "HOPA d",
+      "group": "HOPA",
+      "percent": 100,
+      "role": "standard"
+    },
+    {
+      "id": "HOPAe",
+      "name": "HOPA e",
+      "group": "HOPA",
+      "percent": 100,
+      "role": "standard"
+    },
+    {
+      "id": "HOPAchef",
+      "name": "CHEF (chef de service HOPA)",
+      "group": "HOPA",
+      "percent": 20,
+      "role": "chef"
+    },
+    {
+      "id": "HOPBa",
+      "name": "HOPB a",
+      "group": "HOPB",
+      "percent": 80,
+      "role": "standard"
+    },
+    {
+      "id": "HOPBb",
+      "name": "HOPB b",
+      "group": "HOPB",
+      "percent": 80,
+      "role": "standard"
+    },
+    {
+      "id": "HOPBc",
+      "name": "HOPB c",
+      "group": "HOPB",
+      "percent": 80,
+      "role": "standard"
+    }
+  ]
+}

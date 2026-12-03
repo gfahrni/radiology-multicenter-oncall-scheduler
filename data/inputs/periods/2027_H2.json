@@ -1,0 +1,48 @@
+{
+  "_comment": "Semaines ISO à attribuer. 'holidays' = jours fériés (liste suisse); ajouter une ligne pour un férié supplémentaire.",
+  "round_id": "2027_H2",
+  "round_index": 2,
+  "label": "2027 – Semestre 2",
+  "weeks": [
+    "2027-W27",
+    "2027-W28",
+    "2027-W29",
+    "2027-W30",
+    "2027-W31",
+    "2027-W32",
+    "2027-W33",
+    "2027-W34",
+    "2027-W35",
+    "2027-W36",
+    "2027-W37",
+    "2027-W38",
+    "2027-W39",
+    "2027-W40",
+    "2027-W41",
+    "2027-W42",
+    "2027-W43",
+    "2027-W44",
+    "2027-W45",
+    "2027-W46",
+    "2027-W47",
+    "2027-W48",
+    "2027-W49",
+    "2027-W50",
+    "2027-W51",
+    "2027-W52"
+  ],
+  "holidays": [
+    {
+      "date": "2027-08-01",
+      "name": "Fête nationale"
+    },
+    {
+      "date": "2027-12-25",
+      "name": "Noël"
+    },
+    {
+      "date": "2028-01-01",
+      "name": "Nouvel An"
+    }
+  ]
+}

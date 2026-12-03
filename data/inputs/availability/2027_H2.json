@@ -1,0 +1,40 @@
+{
+  "_comment": "Semaines où la personne est INDISPONIBLE (semaines ISO). Modifier librement puis relancer run_round.py.",
+  "round_id": "2027_H2",
+  "unavailable": {
+    "HOPAa": [
+      "2027-W42",
+      "2027-W47"
+    ],
+    "HOPAb": [
+      "2027-W29",
+      "2027-W48"
+    ],
+    "HOPAc": [
+      "2027-W36",
+      "2027-W40"
+    ],
+    "HOPAd": [
+      "2027-W28",
+      "2027-W47"
+    ],
+    "HOPAe": [
+      "2027-W31",
+      "2027-W45",
+      "2027-W52"
+    ],
+    "HOPBa": [
+      "2027-W32",
+      "2027-W37"
+    ],
+    "HOPBb": [
+      "2027-W29",
+      "2027-W46",
+      "2027-W51"
+    ],
+    "HOPBc": [
+      "2027-W35",
+      "2027-W44"
+    ]
+  }
+}
